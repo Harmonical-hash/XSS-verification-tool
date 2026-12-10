@@ -11,7 +11,7 @@ This is meant to slot in **after** a payload-generating tool (Dalfox, XSStrike, 
 ## Install
 
 ```bash
-git clone https://github.com/<your-github-username>/xssverify.git
+git clone https://github.com/Harmonical-hash/xssverify.git
 cd xssverify
 npm install
 ```
