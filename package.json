@@ -1,0 +1,33 @@
+{
+  "name": "xssverify",
+  "version": "1.0.0",
+  "description": "Real-browser XSS execution checker — confirms genuine payload execution via a real dialog event instead of just checking for text reflection.",
+  "main": "xss-verify.js",
+  "bin": {
+    "xssverify": "./xss-verify.js"
+  },
+  "scripts": {
+    "postinstall": "playwright install chromium || true"
+  },
+  "keywords": [
+    "xss",
+    "security",
+    "pentest",
+    "bug-bounty",
+    "appsec",
+    "playwright",
+    "vulnerability-scanner"
+  ],
+  "author": "Harmonical",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Harmonical-hash/XSS-verification-tool.git"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
